@@ -13,6 +13,14 @@ docker compose up -d --build        # PC: http://localhost:3000
 
 Build pertama butuh beberapa menit.
 
+## Jalankan lewat curl
+
+```bash
+mkdir -p Gnux-debian-Shell && curl -fsSL https://github.com/Palvarzi1234/Gnux-debian-Shell/archive/refs/heads/main.tar.gz | tar -xz --strip-components=1 -C Gnux-debian-Shell && DURATION=1h bash Gnux-debian-Shell/startlinux.sh
+```
+
+Setelah build selesai, buka port 3000 (Cloud Shell: Web Preview > Change port).
+
 ## Catatan
 
 - Login dan pengaturan tersimpan di `~/webtop-debian13-kde` (atau `./config` untuk Compose). Jangan dibagikan atau di-commit.
