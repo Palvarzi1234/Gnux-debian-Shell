@@ -1,0 +1,2 @@
+#!/bin/sh
+exec /usr/bin/brave-browser --no-sandbox --password-store=basic --no-first-run "$@"

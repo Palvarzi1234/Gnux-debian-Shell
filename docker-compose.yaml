@@ -1,0 +1,19 @@
+services:
+  webtop:
+    build:
+      context: .
+      pull: true
+    image: webtop-debian13-kde
+    container_name: webtop-debian13-kde
+    hostname: webtop
+    environment:
+      - PUID=1000
+      - PGID=1000
+      - TZ=Asia/Jakarta
+    ports:
+      - "127.0.0.1:3000:3000"
+    volumes:
+      - ./config:/config
+    shm_size: "1gb"
+    stop_grace_period: 30s
+    restart: unless-stopped
